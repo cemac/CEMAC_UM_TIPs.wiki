@@ -1,20 +1,22 @@
 Welcome to the CEMAC_UM_TIPs wiki!
 
-[[UM Rose starter guide]]
+Pages available :
 
-[[UM Common Issues]]
+> [[UM Rose starter guide]]
 
-[[Post processing of UM output]]
+> [[UM Common Issues]]
 
-[[Running the UKCA]]
+> [[Post processing of UM output]]
 
-[[Aerosol cycling (nested)]]
+> [[Running the UKCA]]
 
-[[v12.0 Nested suite (CASIM or UKCA or both)]]
+> [[Aerosol cycling (nested)]]
 
-[[Nested UKCA (e.g., from Hamish)]]
+> [[v12.0 Nested suite (CASIM or UKCA or both)]]
 
-[[Model output (diagnostics)]]
+> [[Nested UKCA (e.g., from Hamish)]]
+
+> [[Model output (diagnostics)]]
 
 Also see here for some more information :-
 
