@@ -5,10 +5,10 @@ First step (as with other UKCA runs) is to generate a 'spun up' aerosol field to
        - Second nested list item
 
 1. Transplant aerosol data from another UKCA file of some kind (does not have to be the same date) into a met dump for a date around a month before the start of your science runs.
-  i. Can use a copy of job *u-at818* for this - we just need to run the RCF (reconfiguration) stage.
-  ii. Just change the dates and the name of your met file (dm_ic_file under "Driving model setup").
-  iii. This is an N512 run and so will produce N512 file.
-  iv. The file will appear as (for example) :-
+  - i. Can use a copy of job *u-at818* for this - we just need to run the RCF (reconfiguration) stage.
+  - ii. Just change the dates and the name of your met file (dm_ic_file under "Driving model setup").
+  - iii. This is an N512 run and so will produce N512 file.
+  - iv. The file will appear as (for example) :-
 
 ```
 ~/cylc-run/u-at818/share/cycle/20140801T0000Z/glm/ics/glm_astart
