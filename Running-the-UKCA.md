@@ -1,8 +1,8 @@
 First step (as with other UKCA runs) is to generate a 'spun up' aerosol field to initialize the aerosol part of the UKCA start field (since UM met files do not contain aerosol). There are two stages to doing this :-
 
 1.   First list item
-     i) First nested list item
-       ii) Second nested list item
+     - i) First nested list item
+       - Second nested list item
 
 1. Transplant aerosol data from another UKCA file of some kind (does not have to be the same date) into a met dump for a date around a month before the start of your science runs.
   i. Can use a copy of job *u-at818* for this - we just need to run the RCF (reconfiguration) stage.
