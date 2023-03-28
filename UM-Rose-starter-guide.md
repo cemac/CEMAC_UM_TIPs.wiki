@@ -1,4 +1,3 @@
-# UM-Rose starter guide
 
 This is based on the document originally produced by Phil Rosenberg, so thanks to him. Some information may be out of date, though - let us know if you find that something doesn't work and we can update it.
 
