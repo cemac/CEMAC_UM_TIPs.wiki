@@ -25,24 +25,23 @@ Seemed to work ok when I ran it with making ancils switched on - guess the issue
 
 ## Making the ancillaries for Hawaii (or other small islands that are missing in global orography files).
 
-Need to run the suite to make the ancillaries using the ANTS CCI land use dataset.
-(ANTS = Ancillary Tools and Software, CCI =  Climate Change Initiative)
-Steps :-
-In Resolution 1 (etc.) setup set it to "Create new ancillaries"
-In General run options set it to "MAKE_ANCILS_ONLY" and "USE_ANTS"
-Run the suite.
-Think only need to worry about the ANCIL_ANTS jobs working here - have a few other failures, but don't think they're important.
-Copy the ancils to somewhere else. They should appear in :-
-~/cylc-run/SUITE_ID/share/data/ancils/…..
-
-Just need to copy these files :-
-qrparm.veg*, qrparm.orog* and qrparm.mask
-Switch off  "USE_ANTS" and run again - this is when you need to fix the submit-failed issue for Regn1_resn_1_ancil_ukca_s (see below).
-Copy in qrparm.veg*, qrparm.orog* and qrparm.mask (might not need the last one) 
-BUT  - remove the symbolic links in the destination directory first.
-N.B., USE_ANTS doesn't create qrparm.veg.func or qrparm.veg.dist, so need to make sure that these are kept from the run without USE_ANTS.
-In Resolution 1 (etc.) setup set it to "Use ancillaries made by a previous run" and set "MAKE_ANCILS_ONLY" to FALSE. (Also, if this is a new suite, make sure that have built a new executable, or point to an existing one).
-Restart and Run.
+* Need to run the suite to make the ancillaries using the ANTS CCI land use dataset.
+* (ANTS = Ancillary Tools and Software, CCI =  Climate Change Initiative)
+* Steps :-
+  * 1. In Resolution 1 (etc.) setup set it to "Create new ancillaries"
+  * 2. In General run options set it to "MAKE_ANCILS_ONLY" and "USE_ANTS"
+  * 3. Run the suite.
+    * Think only need to worry about the ANCIL_ANTS jobs working here - have a few other failures, but don't think they're important.
+  * 4. Copy the ancils to somewhere else. They should appear in :-
+    * ~/cylc-run/SUITE_ID/share/data/ancils/…..
+    * Just need to copy these files :-
+      * qrparm.veg*, qrparm.orog* and qrparm.mask
+  * 5. Switch off  "USE_ANTS" and run again - this is when you need to fix the submit-failed issue for Regn1_resn_1_ancil_ukca_s (see below).
+  * 6. Copy in qrparm.veg*, qrparm.orog* and qrparm.mask (might not need the last one) 
+    * BUT  - remove the symbolic links in the destination directory first.
+    * N.B., USE_ANTS doesn't create qrparm.veg.func or qrparm.veg.dist, so need to make sure that these are kept from the run without USE_ANTS.
+  * 7. In Resolution 1 (etc.) setup set it to "Use ancillaries made by a previous run" and set "MAKE_ANCILS_ONLY" to FALSE. (Also, if this is a new suite, make sure that have built a new executable, or point to an existing one).
+  * 8. Restart and Run.
 
 
 ## Issue with submit-failed when running Regn1_resn_1_ancil_ukca_s  
