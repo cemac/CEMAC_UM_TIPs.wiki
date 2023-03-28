@@ -6,7 +6,7 @@ Here are the steps needed :-
 
 - Create the spun-up aerosol field - see here :-
 
-  - [Running the UKCA](https://groups.io/g/AtmosModellingLeeds/wiki/Running-the-UKCA)
+  - [[Running the UKCA]]
 
 
 # Running with cycling
