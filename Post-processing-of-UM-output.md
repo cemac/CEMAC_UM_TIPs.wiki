@@ -1,21 +1,13 @@
-Post-processing of UM output
-
-
-
-
-Instructions for Dan Grosvenor's scripts
+# Instructions for Dan Grosvenor's scripts
 https://groups.io/g/AtmosModellingLeeds/wiki/29650
 
+# Meeting where the way different people deal with post processing was discussed
 
-
-
-
-Meeting where the way different people deal with post processing was discussed
 On 23rd Jan, 2018 we had a cloud group meeting and discussed how we each approach post-processing of UM output (generated on Monsoon), what our bottlenecks are and what might be the best approach going forward - with the idea of standardising the approach as much as possible, so that we have shared tools. Hopefully, this will save duplication of efforts and is less likely to lead to mistakes in calculations, scripts, etc. Plus, when we have new people working on the UM they will be able to follow these procedures, hopefully making it easier for them and for the supervisors.
 
 
 
-h2. Useful script examples
+## Useful script examples
 
 
 
@@ -49,7 +41,7 @@ Slack channel on Jesus's scripts :-
 
 
 
-h2. Approaches that people use :-
+## Approaches that people use :-
 
 
 
@@ -101,7 +93,7 @@ Annette
 
 
 
-h2. Other notes
+## Other notes
 
 
 
@@ -163,7 +155,7 @@ h2. Other notes
 
 
 
-h2. Way forward?
+## Way forward?
 
 
 
