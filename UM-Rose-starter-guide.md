@@ -3,8 +3,6 @@ This is based on the document originally produced by Phil Rosenberg, so thanks t
 
 For some alternative instructions on some of these things and more trouble-shooting advice, also see this page :- [[UM_common_issues]]
 
-[TOC:Contents:6]
-
 ## Monsoon
 
 Monsoon is the Met Office supercomputer accessible by their collaborators. This document describes getting the UM to run on Monsoon using the Rose interface.
