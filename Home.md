@@ -16,7 +16,6 @@ Pages available :
 
 > [[Nested UKCA (e.g., from Hamish)]]
 
-> [[Model output (diagnostics)]]
 
 Also see here for some more information :-
 
