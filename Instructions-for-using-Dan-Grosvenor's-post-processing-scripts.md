@@ -1,4 +1,4 @@
-# Instructions for running Dan Grosvenor's post processing UM scripts
+# Git stuff
 
 You can copy the git repository (or clone it so that you can get updates, or make changes perhaps) to either Monsoon or Jasmin (or both) – it should work on either. It depends where your .pp files are.
 
