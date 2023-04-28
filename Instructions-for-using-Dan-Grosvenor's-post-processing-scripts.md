@@ -52,47 +52,51 @@ DRIVER_plot_contours_multi_with_timser.py
  
 
 You tell it what variables to extract in a file called  :-
- NML_set_vars_XXX.py
+ * NML_set_vars_XXX.py
  
 
 And what runs to process using :-
-NML_set_runs_XXX.py
+* NML_set_runs_XXX.py
  
 
 You can choose what is so that you can have different scripts for different projects perhaps. I’ve set up some test ones where XXX = “_Hawaii”. This works on some of my data to extract the SW TOA fluxes as a NetCDF file.
+
+In NML_set_vars_XXX.py you need to specify the set of files to work on for each variable here : 
+* output_filetype_multi.append('*a.pd*')
+
+or similar. This will then use those files as a basis to process. The code tries to find the correct pa, pb, etc. file for the stash variables that it needs, but this only works if the other file (pa, pb, etc. file) has the same naming stucture as the one set above for output_filetype_multi. So, this means that the output frequency has to be the same (e.g., if it needs pb files then they need the same naming and output frequency as the pb files).
  
 Setting whether the variable is to be a vertical integral or not :-
-Set vert_integral_multi to =1 for a vertical integral in  NML_set_vars*.py for the specific variable by doing this :-
-vert_integral_multi.append(1) or
-vert_integral_multi.append(0)
+* Set vert_integral_multi to =1 for a vertical integral in  NML_set_vars*.py for the specific variable by doing this :-
+* vert_integral_multi.append(1) or
+* vert_integral_multi.append(0)
  
 
 Before running on Monsoon need to do :-
-module load scitools/production_legacy-os43-2
+* module load scitools/production_legacy-os43-2
  
 
 Set it running like this :-
-python2.7 DRIVER_plot_contours_multi_with_timser.py 0 _XXX
+* python2.7 DRIVER_plot_contours_multi_with_timser.py 0 _XXX
+
 This tells it to use the NML_vars_XXX.py and the corresponding NML*_runs.py file
 The “0” here tells is to run from the terminal rather than submit to the queue system.
 To have it submit each variable to the queues change the zero above to a 1.
  
-
 The output appears in the same directory as the input files in an output directory.
 One folder for each variable.
 One .nc file for each input file (will contain multiple times if each input file does)
 If you want to concatenate the .nc files into one there's a quick nco command for that :-
 
-cdo mergetime *.nc merged.nc
+* cdo mergetime *.nc merged.nc
  
 
- 
 
 ## Checking jobs on Monsoon
 
 Monitor the status of the job using the qstat command. For example:
 
-qstat -u $USER
+* qstat -u $USER
 
 This will report something like the following:
 
@@ -116,7 +120,7 @@ Also, if want to know the full name of each job then can do :-
 
  
 
-qstat -f
+* qstat -f
 
  
 
