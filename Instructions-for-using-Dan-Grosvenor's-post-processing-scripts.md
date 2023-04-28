@@ -1,4 +1,4 @@
-Instructions for running Dan Grosvenor's post processing UM scripts
+# Instructions for running Dan Grosvenor's post processing UM scripts
 
 You can copy the git repository (or clone it so that you can get updates, or make changes perhaps) to either Monsoon or Jasmin (or both) – it should work on either. It depends where your .pp files are.
 
@@ -14,7 +14,7 @@ git clone https://github.com/dangrosvenor/Python_plotting_scripts.git
 
  
 
-Instructions for setting up Git on Jasmin and Monsoon from Ruth Price
+## Instructions for setting up Git on Jasmin and Monsoon from Ruth Price
 
 I link them using the github website. Go to the website and navigate to the page to create a new repository (assuming you have an account, if not then you'll need to get one first). Give the repository the same name as the one you have on jasmin already, make it private if you don't want anyone else to be able to see it and then press create. On the next page it will have some instructions for how to link your new github repository to the one you have on jasmin ("push an existing repository from the command line").
 
@@ -48,7 +48,7 @@ Ruth
 
  
 
-Instructions for running Dan's post-processing scripts
+# Instructions for running Dan's post-processing scripts
 
  
 
