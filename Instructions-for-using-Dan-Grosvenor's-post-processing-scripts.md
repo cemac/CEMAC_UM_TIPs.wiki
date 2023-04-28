@@ -64,7 +64,9 @@ You can choose what is so that you can have different scripts for different proj
 In NML_set_vars_XXX.py you need to specify the set of files to work on for each variable here : 
 * output_filetype_multi.append('*a.pd*')
 
-or similar. This will then use those files as a basis to process. The code tries to find the correct pa, pb, etc. file for the stash variables that it needs, but this only works if the other file (pa, pb, etc. file) has the same naming stucture as the one set above for output_filetype_multi. So, this means that the output frequency has to be the same (e.g., if it needs pb files then they need the same naming and output frequency as the pb files).
+or similar. This will then use those files as a basis to process. The code tries to find the correct pa, pb, etc. file for the stash variables that it needs, but this only works if the other file (pa, pb, etc. file) has the same naming stucture as the one set above for output_filetype_multi. So, this means that the output frequency has to be the same (e.g., if it needs pb files then they need the same naming and output frequency as the pb files). 
+
+It may be useful to create a directory with soft links (using ln -s) to specific files if you only want to process a limited set of files.
  
 Setting whether the variable is to be a vertical integral or not :-
 * Set vert_integral_multi to =1 for a vertical integral in  NML_set_vars*.py for the specific variable by doing this :-
