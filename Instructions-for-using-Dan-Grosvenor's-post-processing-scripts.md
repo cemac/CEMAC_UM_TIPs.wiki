@@ -30,17 +30,11 @@ and I have this working too so if you have any problems then I can try and help.
 
 To get repository on to monsoon (apologies if you know this already):
 
-On monsoon, cd to where you want the directory to be, then run git clone where is found from looking at your repository on the github website and using "Clone or download". Make sure you use the SSH option (see screenshot) :-
+On monsoon, cd to where you want the directory to be, then run git clone where is found from looking at your repository on the github website and using "Clone or download". Make sure you use the SSH option.
 
- 
-
-
-
- 
 
 That should be all you need to do! I've tried to keep this brief but feel free to come back to me if anything needs explaining more or doesn't work.
 
- 
 
 Ruth
 
@@ -58,21 +52,15 @@ DRIVER_plot_contours_multi_with_timser.py
  
 
 You tell it what variables to extract in a file called  :-
- NML_set_vars.py
+ NML_set_vars_XXX.py
  
 
 And what runs to process using :-
-NML_set_runs.py
+NML_set_runs_XXX.py
  
 
-You can choose what is so that you can have different scripts for different projects perhaps. I’ve set up some test ones where = “_Alberto”. This works on some of my data to extract the SW TOA fluxes as a NetCDF file.
+You can choose what is so that you can have different scripts for different projects perhaps. I’ve set up some test ones where XXX = “_Hawaii”. This works on some of my data to extract the SW TOA fluxes as a NetCDF file.
  
-
-Copy the vertical levels file somewhere and set its location in the NML_runs*.py file for each variable, e.g. :-
-For UKESM 85 level runs :- zlevs_file = '~/py/zlevs_orig_L85_50t_35s_85km'
-For nested 70 level runs :- zlevs_file = '~/py/zlevs_orig_L70_40 '
- 
-
 Setting whether the variable is to be a vertical integral or not :-
 Set vert_integral_multi to =1 for a vertical integral in  NML_set_vars*.py for the specific variable by doing this :-
 vert_integral_multi.append(1) or
@@ -84,22 +72,23 @@ module load scitools/production_legacy-os43-2
  
 
 Set it running like this :-
-python2.7 DRIVER_plot_contours_multi_with_timser.py 0 _UKESM_
-This tells it to use the NML_vars_UKESM_.py and the corresponding NML*_runs.py file
+python2.7 DRIVER_plot_contours_multi_with_timser.py 0 _XXX
+This tells it to use the NML_vars_XXX.py and the corresponding NML*_runs.py file
 The “0” here tells is to run from the terminal rather than submit to the queue system.
 To have it submit each variable to the queues change the zero above to a 1.
  
 
 The output appears in the same directory as the input files in an output directory.
 One folder for each variable.
-One .nc file for each input file (will contain multiple times if each the input file does)
+One .nc file for each input file (will contain multiple times if each input file does)
 If you want to concatenate the .nc files into one there's a quick nco command for that :-
+
 cdo mergetime *.nc merged.nc
  
 
  
 
-Checking jobs on Monsoon
+## Checking jobs on Monsoon
 
 Monitor the status of the job using the qstat command. For example:
 
@@ -137,4 +126,4 @@ Gives lots of info, including the full name. Could grep this for Job_Name
 
 Delete a job from the queue
 
-·         qdel
+qdel
