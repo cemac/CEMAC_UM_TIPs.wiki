@@ -1,5 +1,5 @@
 # Instructions for Dan Grosvenor's scripts
-https://groups.io/g/AtmosModellingLeeds/wiki/29650
+~https://groups.io/g/AtmosModellingLeeds/wiki/29650
 
 https://github.com/dangrosvenor/CEMAC_UM_TIPs/wiki/Instructions-for-using-Dan-Grosvenor's-post-processing-scripts
 
